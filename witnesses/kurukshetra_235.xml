@@ -206,6 +206,14 @@
           </ruby>tvad vā nemasamasi<lb n="7"/>maṃ ca pūrvādyāḥ</l>-->
         <l>anyatara<anchor xml:id="tvatva-start"/>tvatva<anchor xml:id="tvatva-end"/>tvad vā nemasamasi<lb n="7"/>maṃ ca pūrvādyāḥ<note place="above" type="commentary" target="#tvatva-start" targetEnd="#tvatva-end">tvatva iti svarabhedād dviḥ paṭhita eko trodā<sic>tta</sic> dvitīyo nudāttaḥ||</note><space type="punctuation"/></l>
       </lg>
+      <lg xml:id="GPV_1.1.27.2">
+        <l>tyattadyadedadadasas ta<lb n="8"/>thedam eka dvi yuṣmad asmac ca</l>
+        <l>bhavatu kim i<lb n="8"/>ty evam ayaṃ sarvādigaṇo bhyadhāyi bu<lb n="9"/>dhaiḥ<space type="punctuation"/></l>
+      </lg>
+      <lg xml:id="GPV_1.1.37.1">
+        <l>svaẖ prātaẖ punar antas sanuta nīcaiś śanai<pb n="3r"/><lb n="1"/>r ṛte yugapat<space type="punctuation"/></l>
+        <l>uccair ṛdhag ārat pṛthag īṣa<lb n="2"/>d rātrau divā hyaś śvaḥ<space type="punctuation"/></l>
+      </lg>
     </body>
   </text>
 </TEI>
