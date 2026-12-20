@@ -200,11 +200,11 @@
         <l>sarvaṃ<metamark funciton="separation" place="below" ana="#wordBoundary">|</metamark> viśvam u<metamark funciton="separation" place="below" ana="#wordBoundary">|</metamark>bho<metamark
             funciton="separation" place="below" ana="#compoundBoundary">|'
           </metamark> bhayaṃ<metamark funciton="separation" place="below" ana="#wordBoundary">|</metamark> ḍataraṃ<metamark funciton="separation" place="below" ana="#wordBoundary">|</metamark> ḍatame<metamark funciton="separation" place="below" ana="#compoundBoundary">|'</metamark> tarā<lb n="6"/>nyā<metamark funciton="separation" place="below" ana="#compoundBoundary">|'</metamark> ni<metamark funciton="separation" place="below" ana="#wordBoundary">|</metamark><space type="punctuation"/></l>
-        <l>anyatara<ruby>
+        <!--<l>anyatara<ruby>
             <rb>tvatva</rb>
-            <rt>tvatva iti svarabhedād dviḥ paṭhita eko <sic>trodātta</sic> dvitīyo undāttaḥ||</rt>
-          </ruby>tvad vā nemasamasi<lb n="7"/>maṃ ca pūrvādyāḥ</l>
-        <!-- <l>anyatara<anchor xml:id="tvatva-start"/>tvatva<anchor xml:id="tvatva-end"/>tvad vā nemasamasi<lb n="7"/>maṃ ca pūrvādyāḥ<note place="above" type="commentary" target="#tvatva-start" targetEnd="#tvatva-end">tvatva iti svarabhedād dviḥ paṭhita eko <sic>trodātta</sic> dvitīyo undāttaḥ||</note><space type="punctuation"/></l>-->
+            <rt>tvatva iti svarabhedād dviḥ paṭhita eko trodā<sic>tta</sic> dvitīyo nudāttaḥ||</rt>
+          </ruby>tvad vā nemasamasi<lb n="7"/>maṃ ca pūrvādyāḥ</l>-->
+        <l>anyatara<anchor xml:id="tvatva-start"/>tvatva<anchor xml:id="tvatva-end"/>tvad vā nemasamasi<lb n="7"/>maṃ ca pūrvādyāḥ<note place="above" type="commentary" target="#tvatva-start" targetEnd="#tvatva-end">tvatva iti svarabhedād dviḥ paṭhita eko trodā<sic>tta</sic> dvitīyo nudāttaḥ||</note><space type="punctuation"/></l>
       </lg>
     </body>
   </text>
