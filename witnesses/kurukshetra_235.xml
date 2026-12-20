@@ -76,7 +76,7 @@
             </objectDesc>
             <handDesc>
 
-              <handNote scope="sole" script="devanagari" medium="ink black"/>
+              <handNote scope="sole" script="sarada" medium="ink black"/>
             </handDesc>
             <additions>
             </additions>
@@ -211,7 +211,7 @@
         <l>bhavatu kim i<lb n="8"/>ty evam ayaṃ sarvādigaṇo bhyadhāyi bu<lb n="9"/>dhaiḥ<space type="punctuation"/></l>
       </lg>
       <lg xml:id="GPV_1.1.37.1">
-        <l>svaḫ prāta𑇃 punar antas sanuta nīcaiś śanai<pb n="3r"/><lb n="1"/>r ṛte yugapat<space type="punctuation"/></l>
+        <l>svaḫ prātaḫ punar antas sanuta nīcaiś śanai<pb n="3r"/><lb n="1"/>r ṛte yugapat<space type="punctuation"/></l>
         <l>uccair ṛdhag ārat pṛthag īṣa<lb n="2"/>d rātrau divā hyaś śvaḥ<space type="punctuation"/></l>
       </lg>
     </body>
