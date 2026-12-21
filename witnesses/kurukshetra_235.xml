@@ -218,9 +218,13 @@
         <l>sāyaṃ ciraṃ manāg joṣaṃ <lb n="3"/>nikaṣā samayā svayam<space type="punctuation"/></l>
         <l>tūṣṇīṃ bahir a<lb n="4"/>dho naktaṃ mṛṣā hetau sanat sanāt<space type="punctuation"/></l>
       </lg>
-      <lg xml:id="GPV_1.1.37.3">
-        <l>addheddhā <lb n="5"/>sāmi kaṃ śaṃ yog <unclear>vik</unclear> tiro jyog <unlcear>vya</unlcear>tāntarā<space type="punctuation"/> sa<lb n="6"/>nā vināsti svasty anyan nānopāṃśu vihāyasā</l>
-        <l><lb n="7"/>kṣamā doṣā <sic>mudā</sic> mithyā mitho bhīkṣṇaṃ prabāhu<lb n="8"/>kam<space type="punctuation"/> mithur āryahalaṃ sārdhaṃ namaś ca mi<lb n="9"/>thunaṃ purā<space type="punctuation"/></l>
+      <lg xml:id="GPV_1.1.37.3a">
+        <l>addheddhā <lb n="5"/>sāmi kaṃ śaṃ yog <unclear>vik</unclear> tiro jyog <unlcear>vya</unlcear>tāntarā <space type="punctuation"/></l>
+        <l>sa<lb n="6"/>nā vināsti svasty anyan nānopāṃśu vihāyasā</l>
+      </lg>
+      <lg xml:id="GPV_1.1.37.3b">
+        <l><lb n="7"/>kṣamā doṣā <sic>mudā</sic> mithyā mitho bhīkṣṇaṃ prabāhu<lb n="8"/>kam<space type="punctuation"/></l>
+        <l>mithur āryahalaṃ sārdhaṃ namaś ca mi<lb n="9"/>thunaṃ purā<space type="punctuation"/></l>
       </lg>
     </body>
   </text>
