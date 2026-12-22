@@ -211,7 +211,7 @@
         <l>bhavatu kim i<lb n="8"/>ty evam ayaṃ sarvādigaṇo bhyadhāyi bu<lb n="9"/>dhaiḥ<space type="punctuation"/></l>
       </lg>
       <lg xml:id="GPV_1.1.37.1">
-        <l>svaḫ prātaḫ punar antas sanuta nīcaiś śanai<pb n="3r"/><lb n="1"/>r ṛte yugapat<space type="punctuation"/></l>
+        <l>svaḫ prātaḫ punar antas sanuta nīcaiś śanai<pb n="3r" facs="6"/><lb n="1"/>r ṛte yugapat<space type="punctuation"/></l>
         <l>uccair ṛdhag ārāt pṛthag īṣa<lb n="2"/>d rātrau divā hyaś śvaḥ<space type="punctuation"/></l>
       </lg>
       <lg xml:id="GPV_1.1.37.2">
@@ -228,11 +228,15 @@
       </lg>
       <lg xml:id="GPV_1.1.37.4">
         <l>hirug ām aṃ praśāñ ceti vadantaṃ <lb n="10"/>dvijavad yathā<space type="punctuation"/></l>
-        <l>ktvātosunkasunaẖ kṛc ca mānta<pb n="3v"/><lb n="1"/>s sandhyakṣarāntakaḥ<space type="punctuation"/></l>
+        <l>ktvātosunkasunaẖ kṛc ca mānta<pb n="3v" facs="7"/><lb n="1"/>s sandhyakṣarāntakaḥ<space type="punctuation"/></l>
       </lg>
       <lg xml:id="GPV_1.1.37.5"><!-- āryā -->
         <l>taddhita edhājnidhanas ta<lb n="2"/>silā<sic>di</sic> kṛtvasuc suj āsthālau<space type="punctuation"/></l>
         <l>taś ca cvyarthā<lb n="3"/>ś cādyās tathā samāso vyayībhāvaḥ<space type="punctuation"/></l>
+      </lg>
+      <lg xml:id="GPV_1.1.37.6">
+        <l>sadṛśaṃ <lb n="4"/>triṣu liṃgeṣu sarvāsu ca vibhaktiṣu<space type="punctuation"/></l>
+        <l>vacaneṣu <lb n="4"/>ca sarveṣu yan na vyeti tad avyayam<space type="punctuation"/></l>
       </lg>
     </body>
   </text>
