@@ -226,6 +226,14 @@
         <l><lb n="7"/>kṣamā doṣā <sic>mudā</sic> mithyā mitho bhīkṣṇaṃ prabāhu<lb n="8"/>kam<space type="punctuation"/></l>
         <l>mithur āryahalaṃ sārdhaṃ namaś ca mi<lb n="9"/>thunaṃ purā<space type="punctuation"/></l>
       </lg>
+      <lg xml:id="GPV_1.1.37.4">
+        <l>hirug ām aṃ praśāñ ceti vadantaṃ <lb n="10"/>dvijavad yathā<space type="punctuation"/></l>
+        <l>ktvātosunkasunaẖ kṛc ca mānta<pb n="3v"/><lb n="1"/>s sandhyakṣarāntakaḥ<space type="punctuation"/></l>
+      </lg>
+      <lg xml:id="GPV_1.1.37.5"><!-- āryā -->
+        <l>taddhita edhājnidhanas ta<lb n="2"/>silā<sic>di</sic> kṛtvasuc suj āsthālau<space type="punctuation"/></l>
+        <l>taś ca cvyarthā<lb n="3"/>ś cādyās tathā samāso vyayībhāvaḥ<space type="punctuation"/></l>
+      </lg>
     </body>
   </text>
 </TEI>
