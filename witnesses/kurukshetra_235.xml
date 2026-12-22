@@ -235,9 +235,10 @@
         <l>taś ca cvyarthā<lb n="3"/>ś cādyās tathā samāso vyayībhāvaḥ<space type="punctuation"/></l>
       </lg>
       <lg xml:id="GPV_1.1.37.6">
-        <l>sadṛśaṃ <lb n="4"/>triṣu liṃgeṣu sarvāsu ca vibhaktiṣu<space type="punctuation"/></l>
-        <l>vacaneṣu <lb n="4"/>ca sarveṣu yan na vyeti tad avyayam<space type="punctuation"/></l>
+        <l>sadṛśaṃ <lb n="4"/>triṣu liṅgeṣu sarvāsu ca vibhaktiṣu<space type="punctuation"/></l>
+        <l>va<lb n="5"/>caneṣu ca sarveṣu yan na vyeti tad avyayam</l>
       </lg>
+      <p xml:id="GPV_1.1.trailer"><lb n="6"/>prathamasya prathame pāde<space type="punctuation"/></p>
     </body>
   </text>
 </TEI>
